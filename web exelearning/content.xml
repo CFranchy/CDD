@@ -1,0 +1,1694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260428164344DD5UNI</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026042816434487SL0X</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Post Prácticas Externas. Descripción de la SdA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777386412600</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moipz95m-nend4hfxw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Título. Descripción de la Sda</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Título. Descripción de la Sda</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Título. Descripción de la Sda</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moipz95m-nend4hfxw</odePageId>
+      <odeBlockId>block-1776179128652-6w74k0e84</odeBlockId>
+      <blockName>Descripción de la situación de aprendizaje</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95m-nend4hfxw</odePageId>
+          <odeBlockId>block-1776179128652-6w74k0e84</odeBlockId>
+          <odeIdeviceId>idevice-1776179128650-mcst3otrq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La presente situación de aprendizaje se contextualiza tras la finalización del período de formación en prácticas externas del alumnado de primer curso del Ciclo Formativo de Grado Medio en Instalaciones Eléctricas. Durante su desarrollo, el alumnado llevará a cabo análisis reflexivos sobre su experiencia en el entorno empresarial, abordando distintos aspectos como la situación actual del sector en Asturias, las principales dificultades existentes y la propuesta de posibles mejoras.</p>
+<p style="text-align: justify;">Esta propuesta tiene como finalidad que el alumnado sea capaz de extraer conclusiones fundamentadas sobre su futura inserción laboral, al tiempo que se fomenta el desarrollo del pensamiento crítico. Para ello, se plantearán actividades y tareas evaluables de diversa naturaleza, orientadas a evidenciar el grado de adquisición de los aprendizajes previstos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776179128650-mcst3otrq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La presente situación de aprendizaje se contextualiza tras la finalización del período de formación en prácticas externas del alumnado de primer curso del Ciclo Formativo de Grado Medio en Instalaciones Eléctricas. Durante su desarrollo, el alumnado llevará a cabo análisis reflexivos sobre su experiencia en el entorno empresarial, abordando distintos aspectos como la situación actual del sector en Asturias, las principales dificultades existentes y la propuesta de posibles mejoras.</p>\n<p style=\"text-align: justify;\">Esta propuesta tiene como finalidad que el alumnado sea capaz de extraer conclusiones fundamentadas sobre su futura inserción laboral, al tiempo que se fomenta el desarrollo del pensamiento crítico. Para ello, se plantearán actividades y tareas evaluables de diversa naturaleza, orientadas a evidenciar el grado de adquisición de los aprendizajes previstos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95m-nend4hfxw</odePageId>
+      <odeBlockId>block-1776182714983-18xv4llna</odeBlockId>
+      <blockName>Temporalización</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95m-nend4hfxw</odePageId>
+          <odeBlockId>block-1776182714983-18xv4llna</odeBlockId>
+          <odeIdeviceId>idevice-1776182714980-d7xm3u1rc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><span style="font-size: 14pt;"><strong>Sesión 1: Introducción y análisis de la experiencia en FCT</strong></span></p>
+<p style="text-align: justify;"><strong>Objetivos:</strong></p>
+<ul>
+<li style="text-align: justify;">Contextualizar la situación de aprendizaje y sus productos finales</li>
+<li style="text-align: justify;">Reflexionar sobre la experiencia en el entorno de prácticas</li>
+<li style="text-align: justify;">Identificar aspectos relevantes de la empresa y del sector</li>
+</ul>
+<p><span style="font-size: 12pt;"><strong>Actividades:</strong></span></p>
+<ul>
+<li style="text-align: justify;">Presentación de la situación de aprendizaje y de los productos finales (infografía y podcast)</li>
+<li style="text-align: justify;">Lluvia de ideas guiada sobre la experiencia en FCT</li>
+<li style="text-align: justify;">Reflexión inicial individual sobre tareas realizadas, aprendizajes y dificultades encontradas</li>
+<li style="text-align: justify;">Introducción a los aspectos clave que deberán analizar de la empresa</li>
+<li style="text-align: justify;">Recursos: Ordenador, cuaderno o documento digital, guía de reflexión inicial</li>
+</ul>
+<p style="text-align: justify;"> <br /><strong><span style="font-size: 14pt;">Sesión 2: Análisis de la empresa y del sector</span></strong></p>
+<p style="text-align: justify;"><strong>Objetivos:</strong></p>
+<ul>
+<li style="text-align: justify;">Analizar la empresa donde se realizaron las prácticas</li>
+<li style="text-align: justify;">Relacionar la experiencia con el sector de instalaciones eléctricas en Asturias</li>
+<li style="text-align: justify;">Seleccionar información relevante para la infografía</li>
+</ul>
+<p><strong>Actividades:</strong></p>
+<ul>
+<li style="text-align: justify;">Búsqueda y recopilación de información sobre la empresa de prácticas</li>
+<li style="text-align: justify;">Análisis de su actividad, organización y tipo de trabajos realizados</li>
+<li style="text-align: justify;">Análisis del sector en Asturias: situación actual, dificultades y oportunidades</li>
+<li style="text-align: justify;">Identificación de contenidos clave para la infografía</li>
+<li style="text-align: justify;">Recursos: Ordenador con acceso a internet, plantilla de análisis de empresa, apuntes del módulo</li>
+</ul>
+<p style="text-align: justify;"> <br /><span style="font-size: 14pt;"><strong>Sesión 3: Creación de la infografía</strong></span></p>
+<p style="text-align: justify;"><strong>Objetivos:</strong></p>
+<ul>
+<li style="text-align: justify;">Sintetizar la información obtenida sobre la empresa</li>
+<li style="text-align: justify;">Representar visualmente la experiencia de prácticas</li>
+<li style="text-align: justify;">Mejorar la comunicación visual de la información técnica<br /></li>
+</ul>
+<p style="text-align: justify;"><strong>Actividades:</strong></p>
+<ul>
+<li style="text-align: justify;">Explicación de los principios básicos de diseño de infografías</li>
+<li style="text-align: justify;">Elaboración de una infografía sobre la empresa de prácticas</li>
+<li style="text-align: justify;">Inclusión de información sobre tareas realizadas y análisis del sector</li>
+<li style="text-align: justify;">Revisión entre iguales y mejora de la infografía</li>
+<li style="text-align: justify;">Recursos: Ordenador, herramientas de diseño (Canva, PowerPoint u otras), ejemplos de infografías</li>
+</ul>
+<p style="text-align: justify;"> <br /><span style="font-size: 14pt;"><strong>Sesión 4: Preparación del podcast</strong></span></p>
+<p style="text-align: justify;"><strong>Objetivos:</strong></p>
+<ul>
+<li style="text-align: justify;">Estructurar un guion de podcast</li>
+<li style="text-align: justify;">Reflexionar de forma crítica sobre la experiencia en FCT</li>
+<li style="text-align: justify;">Formular preguntas sobre dudas resueltas y no resueltas durante la formación<br /></li>
+</ul>
+<p style="text-align: justify;"><strong>Actividades:</strong></p>
+<ul>
+<li style="text-align: justify;">Explicación de la estructura básica de un podcast (introducción, desarrollo y cierre)</li>
+<li style="text-align: justify;">Elaboración del guion del podcast en parejas o grupos</li>
+<li style="text-align: justify;">Definición de roles (locutor, entrevistador, etc.)</li>
+<li style="text-align: justify;">Preparación de preguntas y contenidos clave sobre la experiencia en prácticas</li>
+<li style="text-align: justify;">Recursos: Ordenador, plantilla de guion de podcast, ejemplos de podcasts</li>
+</ul>
+<p style="text-align: justify;"> <br /><span style="font-size: 14pt;"><strong>Sesión 5: Grabación del podcast</strong></span></p>
+<p style="text-align: justify;"><strong>Objetivos:</strong></p>
+<ul>
+<li style="text-align: justify;">Comunicar de forma oral la experiencia en FCT</li>
+<li style="text-align: justify;">Aplicar técnicas básicas de expresión oral y comunicación técnica</li>
+<li style="text-align: justify;">Producir un podcast como producto final<br /></li>
+</ul>
+<p style="text-align: justify;"><strong>Actividades:</strong></p>
+<ul>
+<li style="text-align: justify;">Recordatorio de pautas de comunicación oral eficaz</li>
+<li style="text-align: justify;">Grabación del podcast en el aula o espacio habilitado</li>
+<li style="text-align: justify;">Edición básica del audio (si es posible)</li>
+<li style="text-align: justify;">Subida del podcast a la plataforma educativa</li>
+<li style="text-align: justify;">Coevaluación mediante rúbrica</li>
+<li style="text-align: justify;">Recursos: Ordenador o dispositivo de grabación, micrófono (si está disponible), software de audio</li>
+</ul>
+<p style="text-align: justify;"> <br /><span style="font-size: 14pt;"><strong>Sesión 6: Presentación y evaluación final</strong></span></p>
+<p style="text-align: justify;"><strong>Objetivos:</strong></p>
+<ul>
+<li style="text-align: justify;">Presentar las infografías y podcasts realizados</li>
+<li style="text-align: justify;">Reflexionar sobre el proceso de aprendizaje en la FCT</li>
+<li style="text-align: justify;">Evaluar el trabajo propio y el de los compañeros<br /></li>
+</ul>
+<p style="text-align: justify;"><strong>Actividades:</strong></p>
+<ul>
+<li style="text-align: justify;">Exposición de las infografías en el aula</li>
+<li style="text-align: justify;">Audición de los podcasts realizados</li>
+<li style="text-align: justify;">Ronda de comentarios y coevaluación entre compañeros</li>
+<li style="text-align: justify;">Reflexión final individual sobre el proceso de aprendizaje</li>
+<li style="text-align: justify;">Puesta en común de conclusiones del grupo</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776182714980-d7xm3u1rc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><span style=\"font-size: 14pt;\"><strong>Sesión 1: Introducción y análisis de la experiencia en FCT</strong></span></p>\n<p style=\"text-align: justify;\"><strong>Objetivos:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Contextualizar la situación de aprendizaje y sus productos finales</li>\n<li style=\"text-align: justify;\">Reflexionar sobre la experiencia en el entorno de prácticas</li>\n<li style=\"text-align: justify;\">Identificar aspectos relevantes de la empresa y del sector</li>\n</ul>\n<p><span style=\"font-size: 12pt;\"><strong>Actividades:</strong></span></p>\n<ul>\n<li style=\"text-align: justify;\">Presentación de la situación de aprendizaje y de los productos finales (infografía y podcast)</li>\n<li style=\"text-align: justify;\">Lluvia de ideas guiada sobre la experiencia en FCT</li>\n<li style=\"text-align: justify;\">Reflexión inicial individual sobre tareas realizadas, aprendizajes y dificultades encontradas</li>\n<li style=\"text-align: justify;\">Introducción a los aspectos clave que deberán analizar de la empresa</li>\n<li style=\"text-align: justify;\">Recursos: Ordenador, cuaderno o documento digital, guía de reflexión inicial</li>\n</ul>\n<p style=\"text-align: justify;\"> <br /><strong><span style=\"font-size: 14pt;\">Sesión 2: Análisis de la empresa y del sector</span></strong></p>\n<p style=\"text-align: justify;\"><strong>Objetivos:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Analizar la empresa donde se realizaron las prácticas</li>\n<li style=\"text-align: justify;\">Relacionar la experiencia con el sector de instalaciones eléctricas en Asturias</li>\n<li style=\"text-align: justify;\">Seleccionar información relevante para la infografía</li>\n</ul>\n<p><strong>Actividades:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Búsqueda y recopilación de información sobre la empresa de prácticas</li>\n<li style=\"text-align: justify;\">Análisis de su actividad, organización y tipo de trabajos realizados</li>\n<li style=\"text-align: justify;\">Análisis del sector en Asturias: situación actual, dificultades y oportunidades</li>\n<li style=\"text-align: justify;\">Identificación de contenidos clave para la infografía</li>\n<li style=\"text-align: justify;\">Recursos: Ordenador con acceso a internet, plantilla de análisis de empresa, apuntes del módulo</li>\n</ul>\n<p style=\"text-align: justify;\"> <br /><span style=\"font-size: 14pt;\"><strong>Sesión 3: Creación de la infografía</strong></span></p>\n<p style=\"text-align: justify;\"><strong>Objetivos:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Sintetizar la información obtenida sobre la empresa</li>\n<li style=\"text-align: justify;\">Representar visualmente la experiencia de prácticas</li>\n<li style=\"text-align: justify;\">Mejorar la comunicación visual de la información técnica<br /></li>\n</ul>\n<p style=\"text-align: justify;\"><strong>Actividades:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Explicación de los principios básicos de diseño de infografías</li>\n<li style=\"text-align: justify;\">Elaboración de una infografía sobre la empresa de prácticas</li>\n<li style=\"text-align: justify;\">Inclusión de información sobre tareas realizadas y análisis del sector</li>\n<li style=\"text-align: justify;\">Revisión entre iguales y mejora de la infografía</li>\n<li style=\"text-align: justify;\">Recursos: Ordenador, herramientas de diseño (Canva, PowerPoint u otras), ejemplos de infografías</li>\n</ul>\n<p style=\"text-align: justify;\"> <br /><span style=\"font-size: 14pt;\"><strong>Sesión 4: Preparación del podcast</strong></span></p>\n<p style=\"text-align: justify;\"><strong>Objetivos:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Estructurar un guion de podcast</li>\n<li style=\"text-align: justify;\">Reflexionar de forma crítica sobre la experiencia en FCT</li>\n<li style=\"text-align: justify;\">Formular preguntas sobre dudas resueltas y no resueltas durante la formación<br /></li>\n</ul>\n<p style=\"text-align: justify;\"><strong>Actividades:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Explicación de la estructura básica de un podcast (introducción, desarrollo y cierre)</li>\n<li style=\"text-align: justify;\">Elaboración del guion del podcast en parejas o grupos</li>\n<li style=\"text-align: justify;\">Definición de roles (locutor, entrevistador, etc.)</li>\n<li style=\"text-align: justify;\">Preparación de preguntas y contenidos clave sobre la experiencia en prácticas</li>\n<li style=\"text-align: justify;\">Recursos: Ordenador, plantilla de guion de podcast, ejemplos de podcasts</li>\n</ul>\n<p style=\"text-align: justify;\"> <br /><span style=\"font-size: 14pt;\"><strong>Sesión 5: Grabación del podcast</strong></span></p>\n<p style=\"text-align: justify;\"><strong>Objetivos:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Comunicar de forma oral la experiencia en FCT</li>\n<li style=\"text-align: justify;\">Aplicar técnicas básicas de expresión oral y comunicación técnica</li>\n<li style=\"text-align: justify;\">Producir un podcast como producto final<br /></li>\n</ul>\n<p style=\"text-align: justify;\"><strong>Actividades:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Recordatorio de pautas de comunicación oral eficaz</li>\n<li style=\"text-align: justify;\">Grabación del podcast en el aula o espacio habilitado</li>\n<li style=\"text-align: justify;\">Edición básica del audio (si es posible)</li>\n<li style=\"text-align: justify;\">Subida del podcast a la plataforma educativa</li>\n<li style=\"text-align: justify;\">Coevaluación mediante rúbrica</li>\n<li style=\"text-align: justify;\">Recursos: Ordenador o dispositivo de grabación, micrófono (si está disponible), software de audio</li>\n</ul>\n<p style=\"text-align: justify;\"> <br /><span style=\"font-size: 14pt;\"><strong>Sesión 6: Presentación y evaluación final</strong></span></p>\n<p style=\"text-align: justify;\"><strong>Objetivos:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Presentar las infografías y podcasts realizados</li>\n<li style=\"text-align: justify;\">Reflexionar sobre el proceso de aprendizaje en la FCT</li>\n<li style=\"text-align: justify;\">Evaluar el trabajo propio y el de los compañeros<br /></li>\n</ul>\n<p style=\"text-align: justify;\"><strong>Actividades:</strong></p>\n<ul>\n<li style=\"text-align: justify;\">Exposición de las infografías en el aula</li>\n<li style=\"text-align: justify;\">Audición de los podcasts realizados</li>\n<li style=\"text-align: justify;\">Ronda de comentarios y coevaluación entre compañeros</li>\n<li style=\"text-align: justify;\">Reflexión final individual sobre el proceso de aprendizaje</li>\n<li style=\"text-align: justify;\">Puesta en común de conclusiones del grupo</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95m-nend4hfxw</odePageId>
+      <odeBlockId>block-1776180354227-xpnb29194</odeBlockId>
+      <blockName>Etapa educativa y nivel</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95m-nend4hfxw</odePageId>
+          <odeBlockId>block-1776180354227-xpnb29194</odeBlockId>
+          <odeIdeviceId>idevice-1776180354225-ca8x3qhle</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<table border="1" style="width: 100%; height: 147.15px; background-color: #bfedd2; border-color: #2dc26b; border-style: solid;">
+<tbody>
+<tr style="height: 36.7875px;">
+<td style="width: 30.9041%; text-align: center; height: 36.7875px;"><span style="font-size: 14pt;"><strong>Etapa</strong></span><br /></td>
+<td style="width: 69.0959%; text-align: center; height: 36.7875px;"><span style="font-size: 14pt;">Formación Profesional de Grado Medio</span></td>
+</tr>
+<tr style="height: 36.7875px;">
+<td style="width: 30.9041%; text-align: center; height: 36.7875px;"><span style="font-size: 14pt;"><strong>Ciclo</strong></span><br /></td>
+<td style="width: 69.0959%; text-align: center; height: 36.7875px;"><span style="font-size: 14pt;">Instalaciones Eleéctricas</span></td>
+</tr>
+<tr style="height: 36.7875px;">
+<td style="width: 30.9041%; text-align: center; height: 36.7875px;"><span style="font-size: 14pt;"><strong>Módulo</strong></span></td>
+<td style="width: 69.0959%; height: 36.7875px; text-align: center;"><span style="font-size: 14pt;">Proyecto Intermodular</span></td>
+</tr>
+<tr style="height: 36.7875px;">
+<td style="width: 30.9041%; text-align: center; height: 36.7875px;"><span style="font-size: 14pt;"><strong>Curso</strong></span></td>
+<td style="width: 69.0959%; height: 36.7875px; text-align: center;"><span style="font-size: 14pt;">1º</span></td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776180354225-ca8x3qhle","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<table border=\"1\" style=\"width: 100%; height: 147.15px; background-color: #bfedd2; border-color: #2dc26b; border-style: solid;\">\n<tbody>\n<tr style=\"height: 36.7875px;\">\n<td style=\"width: 30.9041%; text-align: center; height: 36.7875px;\"><span style=\"font-size: 14pt;\"><strong>Etapa</strong></span><br /></td>\n<td style=\"width: 69.0959%; text-align: center; height: 36.7875px;\"><span style=\"font-size: 14pt;\">Formación Profesional de Grado Medio</span></td>\n</tr>\n<tr style=\"height: 36.7875px;\">\n<td style=\"width: 30.9041%; text-align: center; height: 36.7875px;\"><span style=\"font-size: 14pt;\"><strong>Ciclo</strong></span><br /></td>\n<td style=\"width: 69.0959%; text-align: center; height: 36.7875px;\"><span style=\"font-size: 14pt;\">Instalaciones Eleéctricas</span></td>\n</tr>\n<tr style=\"height: 36.7875px;\">\n<td style=\"width: 30.9041%; text-align: center; height: 36.7875px;\"><span style=\"font-size: 14pt;\"><strong>Módulo</strong></span></td>\n<td style=\"width: 69.0959%; height: 36.7875px; text-align: center;\"><span style=\"font-size: 14pt;\">Proyecto Intermodular</span></td>\n</tr>\n<tr style=\"height: 36.7875px;\">\n<td style=\"width: 30.9041%; text-align: center; height: 36.7875px;\"><span style=\"font-size: 14pt;\"><strong>Curso</strong></span></td>\n<td style=\"width: 69.0959%; height: 36.7875px; text-align: center;\"><span style=\"font-size: 14pt;\">1º</span></td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95m-nend4hfxw</odePageId>
+      <odeBlockId>block-1776180770127-gaorqp3jv</odeBlockId>
+      <blockName>Módulos implicados</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95m-nend4hfxw</odePageId>
+          <odeBlockId>block-1776180770127-gaorqp3jv</odeBlockId>
+          <odeIdeviceId>idevice-1776180770125-hak6ifzxl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este módulo tiene carácter integrador respecto al resto de módulos del ciclo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776180770125-hak6ifzxl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este módulo tiene carácter integrador respecto al resto de módulos del ciclo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95m-nend4hfxw</odePageId>
+      <odeBlockId>block-1776181575379-y2uqs7nck</odeBlockId>
+      <blockName>Agrupaciones y organización espacial</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95m-nend4hfxw</odePageId>
+          <odeBlockId>block-1776181575379-y2uqs7nck</odeBlockId>
+          <odeIdeviceId>idevice-1776181575377-wor3araja</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), se proponen diferentes vías de participación y expresión que favorecen la accesibilidad, la motivación y la personalización del aprendizaje:</p>
+<ul>
+<li><strong>Trabajo individual:</strong> el alumnado elaborará infografías en las que analizará su experiencia en la empresa de prácticas, identificando y poniendo de manifiesto los puntos fuertes y áreas de mejora observadas en el entorno profesional.</li>
+<li><strong>Trabajo en pequeños grupos:</strong> se desarrollará un podcast educativo, en el que el alumnado dará respuesta a cuestiones habituales previas al inicio del ciclo formativo y del periodo de prácticas, contrastando las expectativas iniciales con las respuestas obtenidas y aquellas aún no resueltas, favoreciendo así la reflexión compartida.</li>
+<li><strong>Apoyo docente individualizado:</strong> se contemplarán tutorías personalizadas de seguimiento, orientadas a la mejora progresiva del proyecto, el refuerzo de aspectos concretos y la resolución de dificultades detectadas durante el proceso.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776181575377-wor3araja","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), se proponen diferentes vías de participación y expresión que favorecen la accesibilidad, la motivación y la personalización del aprendizaje:</p>\n<ul>\n<li><strong>Trabajo individual:</strong> el alumnado elaborará infografías en las que analizará su experiencia en la empresa de prácticas, identificando y poniendo de manifiesto los puntos fuertes y áreas de mejora observadas en el entorno profesional.</li>\n<li><strong>Trabajo en pequeños grupos:</strong> se desarrollará un podcast educativo, en el que el alumnado dará respuesta a cuestiones habituales previas al inicio del ciclo formativo y del periodo de prácticas, contrastando las expectativas iniciales con las respuestas obtenidas y aquellas aún no resueltas, favoreciendo así la reflexión compartida.</li>\n<li><strong>Apoyo docente individualizado:</strong> se contemplarán tutorías personalizadas de seguimiento, orientadas a la mejora progresiva del proyecto, el refuerzo de aspectos concretos y la resolución de dificultades detectadas durante el proceso.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95m-nend4hfxw</odePageId>
+      <odeBlockId>block-1776181834209-6jn5o9hko</odeBlockId>
+      <blockName>Espacio</blockName>
+      <iconName>history</iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95m-nend4hfxw</odePageId>
+          <odeBlockId>block-1776181834209-6jn5o9hko</odeBlockId>
+          <odeIdeviceId>idevice-1776181834208-wgvn265e1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aula ordinaria con ordenadores.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776181834208-wgvn265e1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aula ordinaria con ordenadores.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95m-nend4hfxw</odePageId>
+      <odeBlockId>block-1776183383097-0xmm9gy9k</odeBlockId>
+      <blockName>Productos finales del alumnado</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95m-nend4hfxw</odePageId>
+          <odeBlockId>block-1776183383097-0xmm9gy9k</odeBlockId>
+          <odeIdeviceId>idevice-1776183383096-fsbzs2zo5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong>Infografía: </strong>análisis del sector y de la empresa donde realizaron las prácticas externas</li>
+<li><strong>Podcast: </strong>un podcast hablando acerca del grado y de las salidas así como de su experiencia en las prácticas en empresa</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776183383096-fsbzs2zo5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong>Infografía: </strong>análisis del sector y de la empresa donde realizaron las prácticas externas</li>\n<li><strong>Podcast: </strong>un podcast hablando acerca del grado y de las salidas así como de su experiencia en las prácticas en empresa</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95m-nend4hfxw</odePageId>
+      <odeBlockId>block-1776183553310-kjcjbfdbu</odeBlockId>
+      <blockName>Herramientas</blockName>
+      <iconName>calculate</iconName>
+      <odePagStructureOrder>7</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95m-nend4hfxw</odePageId>
+          <odeBlockId>block-1776183553310-kjcjbfdbu</odeBlockId>
+          <odeIdeviceId>idevice-1776183553308-5gsy6t5jq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Docente:</strong> eXeLearning, Aula Virtual, Teams, PowerPoint, Canva, Genially, Forms</p>
+<p><strong>Alumnado</strong>: Procesador de texto (Word, LibreOffice), Canva, Genially, herramientas de grabación y edición de vídeo (cámara del móvil, Clipchamp, Canva vídeo), plataformas en la nube (Drive, OneDrive, Aula Virtual, Teams)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776183553308-5gsy6t5jq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Docente:</strong> eXeLearning, Aula Virtual, Teams, PowerPoint, Canva, Genially, Forms</p>\n<p><strong>Alumnado</strong>: Procesador de texto (Word, LibreOffice), Canva, Genially, herramientas de grabación y edición de vídeo (cámara del móvil, Clipchamp, Canva vídeo), plataformas en la nube (Drive, OneDrive, Aula Virtual, Teams)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moipz95p-518eo61t5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moipz95p-518eo61t5</odePageId>
+      <odeBlockId>block-mnyr5v2b-lczhhnvn4</odeBlockId>
+      <blockName>Justificación de su desarrollo y el impacto esperado</blockName>
+      <iconName>think_alt</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95p-518eo61t5</odePageId>
+          <odeBlockId>block-mnyr5v2b-lczhhnvn4</odeBlockId>
+          <odeIdeviceId>idevice-mnyr5v2b-v9s1n25wp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p></p>
+<p>La presente situación de aprendizaje se contextualiza tras la finalización del período de formación en prácticas externas del alumnado de primer curso del Ciclo Formativo de Grado Medio en Instalaciones Eléctricas. Durante su desarrollo, el alumnado llevará a cabo análisis reflexivos sobre su experiencia en el entorno empresarial, abordando distintos aspectos como la situación actual del sector en Asturias, las principales dificultades existentes y la propuesta de posibles mejoras.</p>
+<p>Esta propuesta tiene como finalidad que el alumnado sea capaz de extraer conclusiones fundamentadas sobre su futura inserción laboral, al tiempo que se fomenta el desarrollo del pensamiento crítico. Para ello, se plantearán actividades y tareas evaluables de diversa naturaleza, orientadas a evidenciar el grado de adquisición de los aprendizajes previstos.</p>
+<p><span style="font-size: 12pt;"><strong>Impacto esperado</strong></span></p>
+<ul>
+<li><span style="font-size: 12pt;"><strong>Empoderamiento profesional:</strong> Que el alumnado pase de ser un mero "aprendiz" a un analista técnico capaz de identificar la realidad productiva de su entorno.</span></li>
+<li><span style="font-size: 12pt;"><strong>Mejora de la competencia comunicativa:</strong> A través de la creación del guion y la grabación del podcast, el alumnado desarrollará habilidades de expresión oral esenciales para el trato con clientes y otros profesionales del sector.</span></li>
+<li><span style="font-size: 12pt;"><strong>Competencia digital técnica:</strong> Uso de herramientas de diseño y edición para sintetizar procesos técnicos complejos en formatos visuales (infografía) y auditivos.</span></li>
+<li><span style="font-size: 12pt;"><strong>Visión territorial:</strong> Comprensión de las particularidades y retos específicos del sector eléctrico en el Principado de Asturias.</span></li>
+</ul>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mnyr5v2b-v9s1n25wp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p></p>\n<p>La presente situación de aprendizaje se contextualiza tras la finalización del período de formación en prácticas externas del alumnado de primer curso del Ciclo Formativo de Grado Medio en Instalaciones Eléctricas. Durante su desarrollo, el alumnado llevará a cabo análisis reflexivos sobre su experiencia en el entorno empresarial, abordando distintos aspectos como la situación actual del sector en Asturias, las principales dificultades existentes y la propuesta de posibles mejoras.</p>\n<p>Esta propuesta tiene como finalidad que el alumnado sea capaz de extraer conclusiones fundamentadas sobre su futura inserción laboral, al tiempo que se fomenta el desarrollo del pensamiento crítico. Para ello, se plantearán actividades y tareas evaluables de diversa naturaleza, orientadas a evidenciar el grado de adquisición de los aprendizajes previstos.</p>\n<p><span style=\"font-size: 12pt;\"><strong>Impacto esperado</strong></span></p>\n<ul>\n<li><span style=\"font-size: 12pt;\"><strong>Empoderamiento profesional:</strong> Que el alumnado pase de ser un mero \"aprendiz\" a un analista técnico capaz de identificar la realidad productiva de su entorno.</span></li>\n<li><span style=\"font-size: 12pt;\"><strong>Mejora de la competencia comunicativa:</strong> A través de la creación del guion y la grabación del podcast, el alumnado desarrollará habilidades de expresión oral esenciales para el trato con clientes y otros profesionales del sector.</span></li>\n<li><span style=\"font-size: 12pt;\"><strong>Competencia digital técnica:</strong> Uso de herramientas de diseño y edición para sintetizar procesos técnicos complejos en formatos visuales (infografía) y auditivos.</span></li>\n<li><span style=\"font-size: 12pt;\"><strong>Visión territorial:</strong> Comprensión de las particularidades y retos específicos del sector eléctrico en el Principado de Asturias.</span></li>\n</ul>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95p-518eo61t5</odePageId>
+      <odeBlockId>block-1776704892562-j8x5k7te0</odeBlockId>
+      <blockName>Relación de la SdA con los ODS y Retos del siglo XXI.</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95p-518eo61t5</odePageId>
+          <odeBlockId>block-1776704892562-j8x5k7te0</odeBlockId>
+          <odeIdeviceId>idevice-1776704892561-im7eanvma</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 14pt;"><strong>Relación de la SdA con los ODS</strong></span></p>
+<ul>
+<li><strong>ODS 4:</strong> Educación de calidad. Al garantizar que el alumnado de formación profesional adquiera las competencias técnicas y profesionales necesarias para el empleo, el trabajo decente y el emprendimiento.</li>
+<li><strong>ODS 8</strong>: Trabajo decente y crecimiento económico. Fomentando la reflexión sobre la inserción laboral y las condiciones del sector de las instalaciones eléctricas.</li>
+<li><strong>ODS 9:</strong> Industria, innovación e infraestructura. Al analizar un sector clave para la transición energética y la infraestructura en Asturias.</li>
+</ul>
+<p><span style="font-size: 14pt;"><strong>Retos del Siglo XXI</strong></span></p>
+<ul>
+<li><span style="font-size: 12pt;"><strong>Competencia en comunicación lingüística:</strong> Desarrollo de la síntesis y la comunicación eficaz de información técnica.</span></li>
+<li><span style="font-size: 12pt;"><strong>Alfabetización digital y mediática: </strong>Creación de contenidos multimodales (infografía interactiva y podcast) como herramientas de aprendizaje y difusión.</span></li>
+<li><span style="font-size: 12pt;"><strong>Pensamiento crítico y reflexivo: </strong>Capacidad para evaluar la propia formación y proponer soluciones a problemas reales detectados en la empresa.</span></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776704892561-im7eanvma","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 14pt;\"><strong>Relación de la SdA con los ODS</strong></span></p>\n<ul>\n<li><strong>ODS 4:</strong> Educación de calidad. Al garantizar que el alumnado de formación profesional adquiera las competencias técnicas y profesionales necesarias para el empleo, el trabajo decente y el emprendimiento.</li>\n<li><strong>ODS 8</strong>: Trabajo decente y crecimiento económico. Fomentando la reflexión sobre la inserción laboral y las condiciones del sector de las instalaciones eléctricas.</li>\n<li><strong>ODS 9:</strong> Industria, innovación e infraestructura. Al analizar un sector clave para la transición energética y la infraestructura en Asturias.</li>\n</ul>\n<p><span style=\"font-size: 14pt;\"><strong>Retos del Siglo XXI</strong></span></p>\n<ul>\n<li><span style=\"font-size: 12pt;\"><strong>Competencia en comunicación lingüística:</strong> Desarrollo de la síntesis y la comunicación eficaz de información técnica.</span></li>\n<li><span style=\"font-size: 12pt;\"><strong>Alfabetización digital y mediática: </strong>Creación de contenidos multimodales (infografía interactiva y podcast) como herramientas de aprendizaje y difusión.</span></li>\n<li><span style=\"font-size: 12pt;\"><strong>Pensamiento crítico y reflexivo: </strong>Capacidad para evaluar la propia formación y proponer soluciones a problemas reales detectados en la empresa.</span></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moipz95q-djb7kzyke</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moipz95q-djb7kzyke</odePageId>
+      <odeBlockId>block-1776705726788-m1odp8yan</odeBlockId>
+      <blockName>Competencias clave (descriptores operativos/perfil de salida)</blockName>
+      <iconName>math</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95q-djb7kzyke</odePageId>
+          <odeBlockId>block-1776705726788-m1odp8yan</odeBlockId>
+          <odeIdeviceId>idevice-1776705726787-qw0c3gfi5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100.037%;">
+<tbody>
+<tr>
+<td style="width: 33.2717%; text-align: center;"><strong>Competencia clave</strong><br /></td>
+<td style="width: 33.2717%; text-align: center;"><strong>Descriptor Operativo (Perfil de Salida Grado Medio)</strong></td>
+<td style="width: 33.2717%; text-align: center;"><strong>Vinculación con la SdA</strong></td>
+</tr>
+<tr>
+<td style="width: 33.2717%;">CCL: Competencia en comunicación lingüística</td>
+<td style="width: 33.2717%;">CCL2. Expresa hechos, conceptos y opiniones de forma oral y escrita con coherencia, adaptándose al contexto profesional del sector eléctrico.</td>
+<td style="width: 33.2717%;">El alumnado debe redactar el guion del podcast y los textos de la infografía usando terminología técnica adecuada.</td>
+</tr>
+<tr>
+<td style="width: 33.2717%;">CD: Competencia digital</td>
+<td style="width: 33.2717%;">CD2. Crea y edita contenidos digitales (infografías y audio) utilizando herramientas específicas para comunicar conocimientos técnicos y experiencias profesionales.</td>
+<td style="width: 33.2717%;">Uso de herramientas como Canva para la infografía y editores de audio para el podcast como producto final.</td>
+</tr>
+<tr>
+<td style="width: 33.2717%;">CPSAA: Competencia personal, social y de aprender a aprender</td>
+<td style="width: 33.2717%;">CPSAA1. Reflexiona sobre su propio proceso de aprendizaje durante las prácticas externas, identificando fortalezas y áreas de mejora para su futura inserción laboral.</td>
+<td style="width: 33.2717%;">La esencia de la SdA es el análisis reflexivo post-FCT y la autoevaluación del desempeño en la empresa.</td>
+</tr>
+<tr>
+<td style="width: 33.2717%;">CE: Competencia emprendedora</td>
+<td style="width: 33.2717%;">CE1. Analiza el entorno productivo y las oportunidades del sector de las instalaciones eléctricas en Asturias, proponiendo mejoras y soluciones a problemas detectados.</td>
+<td style="width: 33.2717%;">Se pide expresamente un análisis de las dificultades y la situación actual del sector en su región.</td>
+</tr>
+<tr>
+<td style="width: 33.2717%;">STEM: Competencia matemática y en ciencia, tecnología e ingeniería</td>
+<td style="width: 33.2717%;"> matemática y en ciencia, tecnología e ingenieríaSTEM3. Analiza y comunica los procesos tecnológicos y las instalaciones observadas durante sus prácticas, utilizando el razonamiento técnico para extraer conclusiones.</td>
+<td style="width: 33.2717%;">Los contenidos de la infografía y el podcast versan sobre tareas reales de montaje y mantenimiento eléctrico.</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776705726787-qw0c3gfi5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100.037%;\">\n<tbody>\n<tr>\n<td style=\"width: 33.2717%; text-align: center;\"><strong>Competencia clave</strong><br /></td>\n<td style=\"width: 33.2717%; text-align: center;\"><strong>Descriptor Operativo (Perfil de Salida Grado Medio)</strong></td>\n<td style=\"width: 33.2717%; text-align: center;\"><strong>Vinculación con la SdA</strong></td>\n</tr>\n<tr>\n<td style=\"width: 33.2717%;\">CCL: Competencia en comunicación lingüística</td>\n<td style=\"width: 33.2717%;\">CCL2. Expresa hechos, conceptos y opiniones de forma oral y escrita con coherencia, adaptándose al contexto profesional del sector eléctrico.</td>\n<td style=\"width: 33.2717%;\">El alumnado debe redactar el guion del podcast y los textos de la infografía usando terminología técnica adecuada.</td>\n</tr>\n<tr>\n<td style=\"width: 33.2717%;\">CD: Competencia digital</td>\n<td style=\"width: 33.2717%;\">CD2. Crea y edita contenidos digitales (infografías y audio) utilizando herramientas específicas para comunicar conocimientos técnicos y experiencias profesionales.</td>\n<td style=\"width: 33.2717%;\">Uso de herramientas como Canva para la infografía y editores de audio para el podcast como producto final.</td>\n</tr>\n<tr>\n<td style=\"width: 33.2717%;\">CPSAA: Competencia personal, social y de aprender a aprender</td>\n<td style=\"width: 33.2717%;\">CPSAA1. Reflexiona sobre su propio proceso de aprendizaje durante las prácticas externas, identificando fortalezas y áreas de mejora para su futura inserción laboral.</td>\n<td style=\"width: 33.2717%;\">La esencia de la SdA es el análisis reflexivo post-FCT y la autoevaluación del desempeño en la empresa.</td>\n</tr>\n<tr>\n<td style=\"width: 33.2717%;\">CE: Competencia emprendedora</td>\n<td style=\"width: 33.2717%;\">CE1. Analiza el entorno productivo y las oportunidades del sector de las instalaciones eléctricas en Asturias, proponiendo mejoras y soluciones a problemas detectados.</td>\n<td style=\"width: 33.2717%;\">Se pide expresamente un análisis de las dificultades y la situación actual del sector en su región.</td>\n</tr>\n<tr>\n<td style=\"width: 33.2717%;\">STEM: Competencia matemática y en ciencia, tecnología e ingeniería</td>\n<td style=\"width: 33.2717%;\"> matemática y en ciencia, tecnología e ingenieríaSTEM3. Analiza y comunica los procesos tecnológicos y las instalaciones observadas durante sus prácticas, utilizando el razonamiento técnico para extraer conclusiones.</td>\n<td style=\"width: 33.2717%;\">Los contenidos de la infografía y el podcast versan sobre tareas reales de montaje y mantenimiento eléctrico.</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95q-djb7kzyke</odePageId>
+      <odeBlockId>block-1776706455000-di52ivscp</odeBlockId>
+      <blockName>Resultados de Aprendizaje y Criterios de Evaluación</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95q-djb7kzyke</odePageId>
+          <odeBlockId>block-1776706455000-di52ivscp</odeBlockId>
+          <odeIdeviceId>idevice-1776706454999-1elmoy6cs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ol>
+<li>Caracteriza las empresas del sector atendiendo a su organización y al tipo de producto o servicio que ofrecen.<strong><br /></strong>
+<ol style="list-style-type: lower-alpha;">
+<li>Se han identificado las empresas tipo más representativas del sector.</li>
+<li>Se ha descrito la estructura organizativa de las empresa</li>
+</ol>
+</li>
+<li>Plantea soluciones a las necesidades del sector teniendo en cuenta la viabilidad<br />de las mismas, los costes asociados y elaborando un pequeño proyecto
+<ol style="list-style-type: lower-alpha;">
+<li>Se han identificado las necesidades.</li>
+<li>Se han planteado en grupo posibles soluciones.</li>
+<li>Se ha obtenido la información relativa a las soluciones planteadas.</li>
+<li>Se han identificado aspectos innovadores que puedan ser de aplicación.</li>
+</ol>
+</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776706454999-1elmoy6cs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol>\n<li>Caracteriza las empresas del sector atendiendo a su organización y al tipo de producto o servicio que ofrecen.<strong><br /></strong>\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Se han identificado las empresas tipo más representativas del sector.</li>\n<li>Se ha descrito la estructura organizativa de las empresa</li>\n</ol>\n</li>\n<li>Plantea soluciones a las necesidades del sector teniendo en cuenta la viabilidad<br />de las mismas, los costes asociados y elaborando un pequeño proyecto\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Se han identificado las necesidades.</li>\n<li>Se han planteado en grupo posibles soluciones.</li>\n<li>Se ha obtenido la información relativa a las soluciones planteadas.</li>\n<li>Se han identificado aspectos innovadores que puedan ser de aplicación.</li>\n</ol>\n</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moipz95q-os5iqtltl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moipz95q-os5iqtltl</odePageId>
+      <odeBlockId>block-1776707842667-bb8nb44c6</odeBlockId>
+      <blockName>Aprendizaje Basado en Proyectos (ABP)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95q-os5iqtltl</odePageId>
+          <odeBlockId>block-1776707842667-bb8nb44c6</odeBlockId>
+          <odeIdeviceId>idevice-1776707842666-nd1fs0bzx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Es el eje central de la SdA. El alumnado no solo recibe información, sino que debe elaborar productos finales (infografía interactiva y podcast) que den respuesta a un desafío real: analizar y comunicar la situación del sector eléctrico en Asturias y su propia experiencia profesional.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776707842666-nd1fs0bzx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Es el eje central de la SdA. El alumnado no solo recibe información, sino que debe elaborar productos finales (infografía interactiva y podcast) que den respuesta a un desafío real: analizar y comunicar la situación del sector eléctrico en Asturias y su propia experiencia profesional.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95q-os5iqtltl</odePageId>
+      <odeBlockId>block-1776707889254-dktz3mpr2</odeBlockId>
+      <blockName>Aprendizaje Cooperativo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95q-os5iqtltl</odePageId>
+          <odeBlockId>block-1776707889254-dktz3mpr2</odeBlockId>
+          <odeIdeviceId>idevice-1776707889254-rdbly3ssm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se utilizará especialmente en las sesiones 4 y 5 (preparación y grabación del podcast). El alumnado trabajará en parejas o pequeños grupos, fomentando la interdependencia positiva y la responsabilidad individual, ya que deben coordinar roles de locución, guionización y edición técnica.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776707889254-rdbly3ssm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se utilizará especialmente en las sesiones 4 y 5 (preparación y grabación del podcast). El alumnado trabajará en parejas o pequeños grupos, fomentando la interdependencia positiva y la responsabilidad individual, ya que deben coordinar roles de locución, guionización y edición técnica.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95q-os5iqtltl</odePageId>
+      <odeBlockId>block-1776707916842-e8hftej1h</odeBlockId>
+      <blockName>Design Thinking</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95q-os5iqtltl</odePageId>
+          <odeBlockId>block-1776707916842-e8hftej1h</odeBlockId>
+          <odeIdeviceId>idevice-1776707916841-r4y2pnww6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se aplicará en la fase de análisis (Sesiones 1 y 2). A través de la técnica de "Empatizar" y "Definir", el alumnado analizará las dificultades detectadas en sus empresas de prácticas para luego "Idear" propuestas de mejora técnica o de organización que plasmarán en sus productos finales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776707916841-r4y2pnww6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se aplicará en la fase de análisis (Sesiones 1 y 2). A través de la técnica de \"Empatizar\" y \"Definir\", el alumnado analizará las dificultades detectadas en sus empresas de prácticas para luego \"Idear\" propuestas de mejora técnica o de organización que plasmarán en sus productos finales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moipz95r-y600nfjn6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moipz95r-y600nfjn6</odePageId>
+      <odeBlockId>block-1776708601224-9qd125uu7</odeBlockId>
+      <blockName>Estrategia del Plan Digital de Centro (PDC)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95r-y600nfjn6</odePageId>
+          <odeBlockId>block-1776708601224-9qd125uu7</odeBlockId>
+          <odeIdeviceId>idevice-1776708601223-8wi1r9fmt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La SdA actúa como un motor para la transformación digital del aula, alineándose con los marcos DigComp y DigCompEdu mediante:</p>
+<ul>
+<li><strong>Alfabetización mediática y técnica:</strong> El alumnado no solo consume tecnología, sino que la utiliza para transformar su experiencia de campo (prácticas) en activos digitales (podcast y recursos gráficos).</li>
+<li><strong>Producción de contenidos especializados:</strong> Mediante el uso de software de edición de audio y diseño visual, se fomenta la capacidad de sintetizar procesos industriales complejos en formatos accesibles y modernos.</li>
+<li><strong>Ecosistemas de trabajo en red:</strong> La utilización de entornos virtuales y almacenamiento en la nube para la gestión de las evidencias del proyecto refuerza la autonomía organizativa, replicando los flujos de trabajo de las empresas del sector eléctrico actual.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776708601223-8wi1r9fmt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La SdA actúa como un motor para la transformación digital del aula, alineándose con los marcos DigComp y DigCompEdu mediante:</p>\n<ul>\n<li><strong>Alfabetización mediática y técnica:</strong> El alumnado no solo consume tecnología, sino que la utiliza para transformar su experiencia de campo (prácticas) en activos digitales (podcast y recursos gráficos).</li>\n<li><strong>Producción de contenidos especializados:</strong> Mediante el uso de software de edición de audio y diseño visual, se fomenta la capacidad de sintetizar procesos industriales complejos en formatos accesibles y modernos.</li>\n<li><strong>Ecosistemas de trabajo en red:</strong> La utilización de entornos virtuales y almacenamiento en la nube para la gestión de las evidencias del proyecto refuerza la autonomía organizativa, replicando los flujos de trabajo de las empresas del sector eléctrico actual.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95r-y600nfjn6</odePageId>
+      <odeBlockId>block-1776708674909-upvhw9l2w</odeBlockId>
+      <blockName>Plan de Lectura, Escritura e Innovación (PLEI)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95r-y600nfjn6</odePageId>
+          <odeBlockId>block-1776708674909-upvhw9l2w</odeBlockId>
+          <odeIdeviceId>idevice-1776708674907-6mkux3x88</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ado que el módulo de Proyecto Intermodular requiere una alta capacidad de síntesis, la SdA colabora con el PLEI de la siguiente forma:</p>
+<ul>
+<li><strong>Dimensión Oral:</strong> La creación del guion y la posterior grabación del podcast trabajan la fluidez, la entonación y el uso de léxico técnico preciso ante un micrófono.</li>
+<li><strong>Dimensión Escrita:</strong> El diseño de la infografía obliga al alumnado a ejercitar la capacidad de resumen y la estructuración lógica de la información técnica, garantizando que el mensaje sea comprensible y profesional.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776708674907-6mkux3x88","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ado que el módulo de Proyecto Intermodular requiere una alta capacidad de síntesis, la SdA colabora con el PLEI de la siguiente forma:</p>\n<ul>\n<li><strong>Dimensión Oral:</strong> La creación del guion y la posterior grabación del podcast trabajan la fluidez, la entonación y el uso de léxico técnico preciso ante un micrófono.</li>\n<li><strong>Dimensión Escrita:</strong> El diseño de la infografía obliga al alumnado a ejercitar la capacidad de resumen y la estructuración lógica de la información técnica, garantizando que el mensaje sea comprensible y profesional.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moipz95r-y600nfjn6</odePageId>
+      <odeBlockId>block-1776708733716-siblksn6d</odeBlockId>
+      <blockName>Programa de Orientación Profesional y Empleabilidad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95r-y600nfjn6</odePageId>
+          <odeBlockId>block-1776708733716-siblksn6d</odeBlockId>
+          <odeIdeviceId>idevice-1776708733715-st7h2vce2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al centrarse en el análisis del sector eléctrico en Asturias y la reflexión post-prácticas, esta propuesta se vincula con las líneas de orientación del centro al:</p>
+<ul>
+<li>Fomentar el autoconocimiento profesional, permitiendo al alumnado identificar sus competencias tras el contacto real con la empresa.</li>
+<li>Desarrollar habilidades blandas o soft skills (comunicación, pensamiento crítico y creatividad) que son determinantes para el éxito en los procesos de selección y la posterior inserción laboral en el Principado.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776708733715-st7h2vce2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al centrarse en el análisis del sector eléctrico en Asturias y la reflexión post-prácticas, esta propuesta se vincula con las líneas de orientación del centro al:</p>\n<ul>\n<li>Fomentar el autoconocimiento profesional, permitiendo al alumnado identificar sus competencias tras el contacto real con la empresa.</li>\n<li>Desarrollar habilidades blandas o soft skills (comunicación, pensamiento crítico y creatividad) que son determinantes para el éxito en los procesos de selección y la posterior inserción laboral en el Principado.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moipz95t-f2nomze6f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moipz95t-f2nomze6f</odePageId>
+      <odeBlockId>block-1776709217291-owhft8vfr</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95t-f2nomze6f</odePageId>
+          <odeBlockId>block-1776709217291-owhft8vfr</odeBlockId>
+          <odeIdeviceId>idevice-1776709217289-k452jgyt4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En la presente SdA no se contemplan atividades complementarias o extraescolares. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776709217289-k452jgyt4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En la presente SdA no se contemplan atividades complementarias o extraescolares. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moipz95u-dv8135ajl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Atribución y fichero descargable.</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moipz95u-dv8135ajl</odePageId>
+      <odeBlockId>block-1776710282925-1145ftey0</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moipz95u-dv8135ajl</odePageId>
+          <odeBlockId>block-1776710282925-1145ftey0</odeBlockId>
+          <odeIdeviceId>idevice-1776710282924-8o3n20s6b</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Post Prácticas Externas. Descripción de la SdA</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked">
+<p><span class="exe-prop-description">-</span></p>
+<p><span class="exe-prop-description">-</span></p>
+<p><span class="exe-prop-description">-</span></p>
+</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
